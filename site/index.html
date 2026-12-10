@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cookies da Lauren · Cookies artesanais em Americana</title>
+  <meta name="description" content="Cookies recheados 100% artesanais feitos pela Lauren em Americana-SP. Escolha seus sabores e faça o pedido direto pelo WhatsApp.">
+  <meta name="theme-color" content="#f3a8c3">
+  <meta property="og:title" content="Cookies da Lauren">
+  <meta property="og:description" content="Cookies recheados 100% artesanais em Americana-SP. Peça pelo WhatsApp.">
+  <meta property="og:image" content="https://cookiesdalauren.com.br/img/logo-og.png">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilo.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="pular" href="#cardapio">Pular para o cardápio</a>
+
+  <header class="topo">
+    <div class="topo__dentro">
+      <a class="marca" href="#inicio" aria-label="Cookies da Lauren, início">
+        <img src="img/logo-icone.webp" alt="" width="55" height="44">
+        <span>Cookies da Lauren</span>
+      </a>
+      <nav class="menu" aria-label="Seções">
+        <a href="#cardapio">Cardápio</a>
+        <a href="#como-pedir">Como pedir</a>
+        <a href="#sobre">Sobre</a>
+      </nav>
+      <details class="menu-movel" data-menu-movel>
+        <summary aria-label="Menu">
+          <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </summary>
+        <nav aria-label="Seções">
+          <a href="#cardapio">Cardápio</a>
+          <a href="#como-pedir">Como pedir</a>
+          <a href="#sobre">Sobre</a>
+        </nav>
+      </details>
+      <button class="botao-carrinho" type="button" aria-controls="carrinho" aria-expanded="false" data-abrir-carrinho>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M5 7h14l-1.2 11.1a2 2 0 0 1-2 1.9H8.2a2 2 0 0 1-2-1.9L5 7Zm4 0V6a3 3 0 0 1 6 0v1"/></svg>
+        <span>Pedido</span>
+        <span class="contador" data-contador aria-label="itens no pedido">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero" data-hero>
+      <div class="hero__palco">
+        <div class="hero__palavra" aria-hidden="true">COOKIES</div>
+        <img class="migalha migalha--1" src="img/recortes/kinder-400.webp" alt="" width="400" height="400">
+        <img class="migalha migalha--2" src="img/recortes/red-velvet-400.webp" alt="" width="400" height="364">
+        <img class="migalha migalha--3" src="img/recortes/tradicional-400.webp" alt="" width="400" height="400">
+        <img class="migalha migalha--fundo migalha--4" src="img/recortes/nutella-ninho-400.webp" alt="" width="400" height="400">
+        <img class="migalha migalha--fundo migalha--5" src="img/recortes/darktella-400.webp" alt="" width="400" height="400">
+        <img class="migalha migalha--fundo migalha--6" src="img/recortes/brigadeirudo-400.webp" alt="" width="400" height="400">
+        <img class="migalha migalha--fundo migalha--8" src="img/recortes/kinder-400.webp" alt="" width="400" height="400">
+        <div class="hero__nome">
+          <span aria-hidden="true">DA</span>
+          <div class="hero__cookie" data-palco>
+            <img class="ativo" src="img/recortes/brigadeirudo.webp" alt="Cookie Brigadeirudo" width="800" height="716" fetchpriority="high">
+          </div>
+          <span aria-hidden="true">LAUREN</span>
+        </div>
+      </div>
+      <div class="hero__baixo">
+        <div class="hero__texto">
+          <h1>Muito recheio em cada mordida.</h1>
+          <p class="hero__sub">Cookies artesanais, feitos à mão em Americana.</p>
+          <div class="hero__acoes">
+            <a class="btn btn--escuro" href="#cardapio">Ver cardápio</a>
+            <a class="btn btn--linha" data-whats-direto href="https://wa.me/5519953261046" target="_blank" rel="noopener">Falar no WhatsApp</a>
+          </div>
+          <p class="hero__horario">Pedidos de segunda a sexta, das 9h30 às 17h.</p>
+        </div>
+        <div class="sabor" data-sabor>
+          <div class="sabor__linha">
+            <div>
+              <p class="sabor__nome" data-sabor-nome>Brigadeirudo</p>
+              <p class="sabor__preco" data-sabor-preco></p>
+            </div>
+            <div class="qtd" data-sabor-qtd data-qtd="brigadeirudo"></div>
+          </div>
+          <div class="sabor__pontos" role="group" aria-label="Escolher sabor em destaque">
+            <button type="button" class="pausa" data-pausa aria-label="Pausar animações">
+              <svg class="icone-pausar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
+              <svg class="icone-tocar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="pulantes" aria-hidden="true"><div class="pulantes__trilho" data-pulantes></div></div>
+
+    <div class="fundo-cardapio">
+    <section class="cardapio" id="cardapio" aria-labelledby="titulo-cardapio">
+      <div class="secao-cabeca">
+        <h2 id="titulo-cardapio">Cardápio</h2>
+        <div class="filtros" role="group" aria-label="Filtrar por tamanho">
+          <button type="button" class="filtro" aria-pressed="true" data-filtro="todos">Todos</button>
+          <button type="button" class="filtro" aria-pressed="false" data-filtro="120g">120 g</button>
+          <button type="button" class="filtro" aria-pressed="false" data-filtro="90g">90 g</button>
+        </div>
+      </div>
+
+      <noscript>
+        <p>O cardápio não carregou neste navegador. <a href="https://wa.me/5519953261046">Peça os sabores direto pelo WhatsApp (19) 95326-1046</a>.</p>
+      </noscript>
+
+      <div class="grupo" data-grupo="120g">
+        <h3>Cookies de 120 g <span>4 sabores</span></h3>
+        <ul class="grade" data-lista="120g"></ul>
+      </div>
+      <div class="linha-grupos">
+        <div class="grupo" data-grupo="90g">
+          <h3>Cookies de 90 g <span>3 sabores</span></h3>
+          <ul class="grade" data-lista="90g"></ul>
+        </div>
+        <div class="grupo" data-grupo="novidade">
+          <h3>Torta <span>porção individual</span></h3>
+          <ul class="grade" data-lista="novidade"></ul>
+        </div>
+      </div>
+      <p class="cardapio__alergia">Tem alergia ou restrição? Pergunte os ingredientes <a href="https://wa.me/5519953261046?text=Oi%2C%20Lauren!%20Tenho%20uma%20d%C3%BAvida%20sobre%20ingredientes." target="_blank" rel="noopener">pelo WhatsApp</a> antes de pedir.</p>
+    </section>
+    </div>
+
+    <section class="como" id="como-pedir" aria-labelledby="titulo-como">
+      <h2 id="titulo-como">Como pedir</h2>
+      <ol class="passos">
+        <li><strong>Escolha os sabores</strong> Adicione os cookies no cardápio e ajuste as quantidades.</li>
+        <li><strong>Abra o seu pedido</strong> Informe seu nome, se prefere retirada ou entrega e a forma de pagamento.</li>
+        <li><strong>Envie pelo WhatsApp</strong> A mensagem já vai pronta. A Lauren confirma e combina os detalhes com você.</li>
+      </ol>
+      <dl class="infos">
+        <div><dt>Horário</dt><dd>Segunda a sexta, 9h30 às 17h<br>Sábado e domingo fechado</dd></div>
+        <div><dt>Pagamento</dt><dd>Pix ou cartão</dd></div>
+        <div><dt>Entrega ou retirada</dt><dd>Local, prazo e taxa de entrega são combinados pelo WhatsApp.</dd></div>
+      </dl>
+    </section>
+
+    <section class="insta" id="instagram" aria-labelledby="titulo-insta">
+      <div class="insta__cabeca">
+        <h2 id="titulo-insta">Conheça nosso Instagram</h2>
+        <p>Fornadas, sabores novos e muito recheio em <strong>@cookies.dalauren</strong>.</p>
+        <a class="btn btn--escuro" href="https://www.instagram.com/cookies.dalauren/" target="_blank" rel="noopener">Seguir no Instagram</a>
+      </div>
+      <div class="insta__janela"><ul class="insta__trilho" data-insta></ul></div>
+      <button type="button" class="pausa insta__pausa" data-pausa aria-label="Pausar animações">
+        <svg class="icone-pausar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
+        <svg class="icone-tocar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+      </button>
+    </section>
+
+    <section class="sobre" id="sobre" aria-labelledby="titulo-sobre">
+      <div class="sobre__dentro">
+        <div class="sobre__retrato">
+          <img class="sobre__logo" src="img/logo.webp" alt="Ilustração da Lauren mordendo um cookie" width="548" height="731" loading="lazy">
+          <img class="boia boia--1" src="img/recortes/brigadeirudo-400.webp" alt="" width="400" height="358" loading="lazy">
+          <img class="boia boia--2" src="img/recortes/red-velvet-400.webp" alt="" width="400" height="364" loading="lazy">
+          <img class="boia boia--3" src="img/recortes/kinder-400.webp" alt="" width="400" height="400" loading="lazy">
+          <svg class="carimbo" viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="60"/>
+            <path id="volta" fill="none" d="M60 60m-43 0a43 43 0 1 1 86 0a43 43 0 1 1-86 0"/>
+            <text><textPath href="#volta" textLength="266">FEITO À MÃO • EM AMERICANA •</textPath></text>
+          </svg>
+        </div>
+        <div class="sobre__texto">
+          <h2 id="titulo-sobre">Prazer, eu sou a Lauren</h2>
+          <p class="sobre__abre">Foi do meu amor por doces que nasceu o Cookies da Lauren.</p>
+          <p>Coloco a mão na massa todos os dias para fazer cookies recheados, macios por dentro e crocantes por fora, com ingredientes de qualidade.</p>
+          <p>E não faço isso sozinha. Meu marido é meu sócio e cuida do financeiro e do marketing. Minha mãe me apoia em cada etapa, e meu irmão ajuda na produção. Sem eles, nada disso seria possível.</p>
+          <blockquote class="sobre__frase">“Cada cookie carrega um pedaço do que eu amo fazer.”</blockquote>
+          <ul class="fatos">
+            <li>100% artesanal</li>
+            <li>7 sabores de cookie</li>
+            <li>Americana-SP</li>
+          </ul>
+          <p>Vai ter festa ou evento? Dá para encomendar pelo WhatsApp.</p>
+          <div class="sobre__acoes">
+            <a class="btn btn--claro" href="https://wa.me/5519953261046?text=Oi%2C%20Lauren!%20Quero%20encomendar%20cookies%20para%20um%20evento." target="_blank" rel="noopener">Encomendar para evento</a>
+            <a class="btn btn--contorno" href="https://www.instagram.com/cookies.dalauren/" target="_blank" rel="noopener">Instagram @cookies.dalauren</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="peca" id="peca-agora" aria-labelledby="titulo-peca" data-peca>
+      <div class="chuva" data-chuva aria-hidden="true"></div>
+      <div class="peca__caixa">
+        <h2 id="titulo-peca">Peça agora</h2>
+        <p>Escolha os sabores e o pedido vai pronto para o WhatsApp da Lauren.</p>
+        <div class="peca__acoes" data-peca-vazio>
+          <a class="btn btn--escuro" href="#cardapio">Escolher sabores</a>
+          <a class="btn btn--linha" href="https://wa.me/5519953261046" target="_blank" rel="noopener">Falar no WhatsApp</a>
+        </div>
+        <div class="peca__acoes" data-peca-cheio hidden>
+          <button type="button" class="btn btn--escuro" data-abrir-carrinho aria-controls="carrinho" aria-expanded="false"><span data-peca-resumo></span></button>
+        </div>
+        <p class="peca__info">Segunda a sexta, 9h30 às 17h · Pix ou cartão</p>
+      </div>
+      <button type="button" class="pausa peca__pausa" data-pausa aria-label="Pausar animações">
+        <svg class="icone-pausar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zm6 0h4v14h-4z"/></svg>
+        <svg class="icone-tocar" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+      </button>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="rodape__dentro">
+      <div class="rodape__marca">
+        <img src="img/logo-icone.webp" alt="" width="72" height="72" loading="lazy">
+        <p>Cookies artesanais, recheados e feitos à mão em Americana-SP.</p>
+      </div>
+      <nav aria-labelledby="rodape-site">
+        <h2 id="rodape-site">No site</h2>
+        <ul>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#como-pedir">Como pedir</a></li>
+          <li><a href="#sobre">Sobre a Lauren</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Fale com a gente</h2>
+        <ul>
+          <li><a href="https://wa.me/5519953261046" target="_blank" rel="noopener">WhatsApp (19) 95326-1046</a></li>
+          <li><a href="https://www.instagram.com/cookies.dalauren/" target="_blank" rel="noopener">Instagram @cookies.dalauren</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Pedidos</h2>
+        <ul class="rodape__info">
+          <li>Segunda a sexta, 9h30 às 17h</li>
+          <li>Pix ou cartão</li>
+          <li>Entrega a combinar ou retirada</li>
+        </ul>
+      </div>
+    </div>
+    <div class="rodape__cookies" aria-hidden="true" data-rodape-cookies></div>
+    <div class="rodape__base">
+      <p>© 2026 Cookies da Lauren</p>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <p class="sr-only" aria-live="polite" data-anuncio></p>
+
+  <!-- Barra fixa no celular -->
+  <div class="barra-movel" data-barra>
+    <button type="button" class="btn btn--escuro" data-abrir-carrinho hidden>
+      <span data-barra-resumo></span>
+    </button>
+    <a class="btn btn--escuro" data-barra-cardapio href="#cardapio">Ver cardápio</a>
+  </div>
+
+  <!-- Carrinho -->
+  <div class="carrinho-fundo" data-fechar-carrinho hidden></div>
+  <aside class="carrinho" id="carrinho" role="dialog" aria-modal="true" aria-labelledby="titulo-carrinho" aria-hidden="true" inert>
+    <div class="carrinho__topo">
+      <h2 id="titulo-carrinho">Seu pedido</h2>
+      <button type="button" class="fechar" data-fechar-carrinho aria-label="Fechar pedido">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+    </div>
+    <div class="carrinho__corpo">
+      <p class="vazio" data-vazio>Seu pedido está vazio. Escolha seus cookies no cardápio.</p>
+      <p class="desfazer" data-desfazer hidden><span data-desfazer-texto></span> <button type="button" data-desfazer-botao>Desfazer</button></p>
+      <ul class="itens" data-itens></ul>
+      <form class="form" data-form novalidate>
+        <label>Seu nome
+          <input name="nome" autocomplete="name" required>
+        </label>
+        <fieldset>
+          <legend>Como prefere receber?</legend>
+          <label class="opcao"><input type="radio" name="modo" value="retirada" checked> Retirada</label>
+          <label class="opcao"><input type="radio" name="modo" value="entrega"> Entrega (a combinar)</label>
+        </fieldset>
+        <p class="dica-entrega" data-dica-retirada>O local e o horário da retirada são combinados pelo WhatsApp.</p>
+        <p class="dica-entrega" data-campo-endereco hidden>O prazo e a taxa da entrega são combinados pelo WhatsApp.</p>
+        <label data-campo-endereco hidden>Endereço com bairro
+          <input name="endereco" autocomplete="street-address">
+        </label>
+        <fieldset>
+          <legend>Pagamento</legend>
+          <label class="opcao"><input type="radio" name="pagamento" value="Pix" checked> Pix</label>
+          <label class="opcao"><input type="radio" name="pagamento" value="Cartão"> Cartão</label>
+        </fieldset>
+        <label><span>Observação <span class="opcional">(opcional)</span></span>
+          <textarea name="obs" rows="2" placeholder="Ex.: é presente, retiro às 16h"></textarea>
+        </label>
+        <p class="erro" id="erro-form" data-erro role="alert"></p>
+      </form>
+    </div>
+    <div class="carrinho__rodape">
+      <p class="sr-only" aria-live="polite" data-anuncio-carrinho></p>
+      <p class="aviso-horario" data-fora-horario hidden>Estamos fora do horário. Pode enviar: a resposta vem de segunda a sexta, das 9h30 às 17h.</p>
+      <p class="total"><span data-total-rotulo>Total</span> <strong data-total>R$ 0,00</strong></p>
+      <button type="button" class="btn btn--whats" data-enviar disabled>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
+        Enviar pedido no WhatsApp
+      </button>
+      <p class="reserva" data-reserva hidden>O WhatsApp não abriu? <button type="button" data-copiar>Copiar pedido</button> e envie para (19) 95326-1046.</p>
+    </div>
+  </aside>
+</body>
+</html>

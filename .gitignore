@@ -1,0 +1,20 @@
+# dependências
+node_modules/
+
+# ferramentas locais (podem guardar tokens)
+.claude/
+.impeccable/
+.playwright-mcp/
+
+# segredos
+.env
+.env.*
+
+# arquivos brutos e gerados
+originais/
+versoes/
+*.zip
+*.log
+
+# anotações de trabalho
+docs/*.md

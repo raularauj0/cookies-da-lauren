@@ -1,0 +1,68 @@
+// Cardápio. Para mudar preço, texto ou foto, edite aqui.
+// grupo: 'novidade' | '120g' | '90g'
+export const PRODUTOS = [
+  {
+    id: 'torta-escocesa',
+    nome: 'Torta Escocesa',
+    grupo: 'novidade',
+    descricao: 'Torta escocesa Butter Scotch em porção individual.',
+    preco: 11.9,
+    img: 'img/produtos/torta-escocesa.webp',
+  },
+  {
+    id: 'brigadeirudo',
+    nome: 'Brigadeirudo',
+    grupo: '120g',
+    descricao: 'Massa tradicional com gotas de chocolate ao leite, recheio de brigadeiro 50% cacau e granulado por cima.',
+    preco: 15.9,
+    img: 'img/produtos/brigadeirudo.webp',
+  },
+  {
+    id: 'nutella-tradicional',
+    nome: 'Nutella Tradicional',
+    grupo: '120g',
+    descricao: 'Massa tradicional com gotas de chocolate ao leite, recheio de Nutella e avelã moída por cima.',
+    preco: 15.9,
+    img: 'img/produtos/nutella-tradicional.webp',
+  },
+  {
+    id: 'nutella-ninho',
+    nome: 'Nutella c/ Ninho',
+    grupo: '120g',
+    descricao: 'Massa dark com gotas de chocolate ao leite, recheio de Nutella, creme de leitinho e Leite Ninho.',
+    preco: 15.9,
+    img: 'img/produtos/nutella-ninho.webp',
+  },
+  {
+    id: 'kinder',
+    nome: 'Kinder Bueno',
+    grupo: '120g',
+    descricao: 'Massa tradicional com gotas de chocolate ao leite e branco, recheio de creme Kinder Bueno e um pedaço do chocolate por cima.',
+    preco: 17.9,
+    img: 'img/produtos/kinder.webp',
+  },
+  {
+    id: 'redzinho',
+    nome: 'Redzinho',
+    grupo: '90g',
+    descricao: 'Massa red velvet com gotas de chocolate branco e recheio cremoso de cheesecake.',
+    preco: 10.9,
+    img: 'img/produtos/red-velvet.webp',
+  },
+  {
+    id: 'darktella',
+    nome: 'DarkTella',
+    grupo: '90g',
+    descricao: 'Massa dark com gotas de chocolate ao leite e recheio de Nutella.',
+    preco: 10.9,
+    img: 'img/produtos/darktella.webp',
+  },
+  {
+    id: 'tradicional',
+    nome: 'Tradicionalzão Gotas',
+    grupo: '90g',
+    descricao: 'Massa tradicional com muitas gotas de chocolate ao leite.',
+    preco: 9.9,
+    img: 'img/produtos/tradicional.webp',
+  },
+];
