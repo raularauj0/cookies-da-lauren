@@ -2,6 +2,8 @@
 
 Redesign do site da Cookies da Lauren, marca de cookies artesanais de Americana (SP). O cliente monta o pedido no site e envia pronto para o WhatsApp da loja, sem banco de dados e sem dados de cartão.
 
+**[Ver o site funcionando](https://raularauj0.github.io/cookies-da-lauren/)** (demonstração: os botões de pedido abrem o WhatsApp real da loja)
+
 ![Página inicial no computador](docs/img/desktop.png)
 
 <img src="docs/img/celular.png" alt="Página inicial no celular" width="300">
