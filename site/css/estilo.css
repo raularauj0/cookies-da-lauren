@@ -14,7 +14,7 @@
   --whats: #1a7f44;
   --erro: #b01e2c;
 
-  --display: 'Bagel Fat One', 'Cooper Black', Georgia, serif;
+  --display: 'Lily Script One', 'Cooper Black', Georgia, serif;
   --sans: 'Figtree', system-ui, -apple-system, 'Segoe UI', sans-serif;
 
   --largura: 1160px;
@@ -100,7 +100,7 @@ a { color: inherit; }
 .marca {
   display: flex; align-items: center; gap: 10px;
   text-decoration: none;
-  font: 400 1.2rem/1 var(--display);
+  font: 400 1.35rem/1.05 var(--display);
   color: var(--choco);
 }
 .marca img { width: auto; height: 44px; }
@@ -271,7 +271,7 @@ a { color: inherit; }
 .cookie h4 { font: 400 1.35rem/1.15 var(--display); margin: 0 0 6px; color: var(--choco); }
 .cookie p { color: var(--texto-suave); font-size: .97rem; margin-bottom: 16px; flex: 1; }
 .cookie__compra { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding-top: 14px; border-top: 1px solid var(--borda); }
-.cookie .preco { font: 400 1.25rem/1 var(--display); white-space: nowrap; }
+.cookie .preco { font: 700 1.15rem/1 var(--sans); white-space: nowrap; }
 .total strong { white-space: nowrap; }
 /* telas médias: colunas fixas, para nenhum cookie sobrar sozinho na linha */
 @media (min-width: 740px) and (max-width: 1099px) {
@@ -386,7 +386,7 @@ a { color: inherit; }
 .post__topo { display: flex; align-items: center; gap: 10px; padding: 10px 2px; font-weight: 700; font-size: .95rem; }
 .post__topo img { width: 34px; height: 34px; object-fit: contain; background: var(--rosa); border-radius: 50%; padding: 2px; }
 .post__foto { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
-.post__legenda { display: block; padding: 12px 2px 0; font: 400 1.15rem/1.2 var(--display); }
+.post__legenda { display: block; padding: 12px 2px 0; font: 700 1.05rem/1.3 var(--sans); }
 .pausa.insta__pausa { position: absolute; right: 16px; bottom: 16px; margin: 0; background: var(--creme); color: var(--choco); }
 @media (max-width: 600px) { .post { width: 230px; margin-right: 22px; } }
 @media (prefers-reduced-motion: reduce) {
@@ -509,7 +509,7 @@ a { color: inherit; }
 .form [aria-invalid="true"] { border-color: var(--erro); }
 .carrinho__rodape { padding: 16px 20px 20px; border-top: 1px solid var(--borda); background: #fff; }
 .total { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px; font-size: 1.05rem; }
-.total strong { font: 400 1.5rem/1 var(--display); color: var(--choco); }
+.total strong { font: 700 1.4rem/1 var(--sans); color: var(--choco); }
 
 /* Responsivo */
 @media (max-width: 860px) {
