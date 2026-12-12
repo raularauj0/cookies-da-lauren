@@ -50,13 +50,20 @@ for (const grupo of ['120g', '90g', 'novidade']) {
 
 // ---------- Posts do Instagram passando ----------
 // Para usar outro post: troque a foto, a legenda ou o link aqui.
-const PERFIL = 'https://www.instagram.com/cookies.dalauren/';
-// a torta vai para o fim da fila
-const posts = [...PRODUTOS].sort((a, b) => (a.grupo === 'novidade') - (b.grupo === 'novidade')).map((p) => ({
-  foto: menor(p.img, 480),
-  alt: p.nome,
-  legenda: p.grupo === 'novidade' ? `${p.nome}, a novidade da casa` : p.nome,
-  link: PERFIL,
+// os mais vistos e curtidos do perfil em 12/2026
+const posts = [
+  ['recheio', 'reel/Ddo57J5hDg8', 'Olha esse recheio', 'Cookie aberto com recheio escorrendo'],
+  ['kinder', 'p/DexBi6igBui', 'Kinder Bueno', 'Cookie com um pedaço de Kinder Bueno por cima'],
+  ['sabores', 'reel/DNysJ-yXjPJ', 'Cada um de um jeito', 'Seis cookies de sabores diferentes em uma tábua'],
+  ['gotas', 'p/DeMnzuRAKQP', 'Chocolate do começo ao fim', 'Cookie com gotas e granulado de chocolate em um prato'],
+  ['fornada', 'reel/DLu7W-bspk6', 'Fornada saindo', 'Cookies recheados em uma bancada'],
+  ['prato', 'p/DW36IJyjQn9', 'Escuro ou tradicional?', 'Dois cookies em um prato, um de chocolate e um tradicional'],
+  ['saquinhos', 'p/DXO-Ye2DeEo', 'Embalados um a um', 'Três cookies em saquinhos transparentes'],
+].map(([foto, caminho, legenda, alt]) => ({
+  foto: `img/insta/${foto}.webp`,
+  legenda,
+  alt: alt.replaceAll('"', '&quot;'),
+  link: `https://www.instagram.com/${caminho}/`,
 }));
 // a lista vai duas vezes para o movimento não ter fim; a cópia fica fora do teclado e do leitor de tela
 $('[data-insta]').innerHTML = [...posts, ...posts].map((post, i) => {
@@ -263,8 +270,8 @@ enviar.addEventListener('click', () => {
     obs: form.obs.value,
   };
   limparErro();
-  if (!dados.nome) { mostrarErro(form.nome, 'Escreva seu nome para a Lauren saber de quem é o pedido.'); return; }
-  if (dados.modo === 'entrega' && !dados.endereco) { mostrarErro(form.endereco, 'Escreva o endereço com bairro para combinar a entrega.'); return; }
+  if (!dados.nome) { mostrarErro(form.nome, 'Coloque seu nome pra gente saber de quem é o pedido.'); return; }
+  if (dados.modo === 'entrega' && !dados.endereco) { mostrarErro(form.endereco, 'Coloque o endereço com bairro pra gente combinar a entrega.'); return; }
   // Mesma aba: funciona também no navegador interno do Instagram, que bloqueia popups.
   // O carrinho fica salvo, então voltar ao site não perde nada.
   mensagem = montarMensagem(carrinho, PRODUTOS, dados);

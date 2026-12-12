@@ -137,11 +137,9 @@ a { color: inherit; }
   position: relative; z-index: 1;
   display: flex; align-items: center; justify-content: center; gap: calc(var(--letra) * .22);
   padding: 0 0 calc((var(--tam) - var(--letra)) * .5); /* sem folga em cima: o cookie passa na frente de COOKIES */
-  font-size: var(--letra); line-height: 1; white-space: nowrap; color: var(--creme);
+  font-size: var(--letra); line-height: 1; white-space: nowrap; color: var(--choco);
   transform: translate3d(calc(var(--mx) * 6px), calc(var(--rolagem) * .1px), 0);
 }
-/* contorno marrom: o creme sozinho sumia no rosa */
-.hero__nome span { -webkit-text-stroke: .11em var(--choco); paint-order: stroke fill; }
 .hero__cookie {
   position: relative; z-index: 1; flex: none;
   width: calc(var(--tam) * .97); height: 1em;
